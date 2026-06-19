@@ -63,8 +63,11 @@ def run_benchmark(data_path: str):
         
         for i, q in enumerate(turns):
             console.print(f"\n[bold magenta]Vòng {i+1}:[/bold magenta] {q[:100]}...")
+            import time
             baseline.reply(user_id, q)
+            time.sleep(1)
             adv.reply(user_id, q)
+            time.sleep(1)
             
         console.print(f"\n[bold cyan]--- Testing Recall for User: {user_id} ---[/bold cyan]")
         
@@ -75,7 +78,9 @@ def run_benchmark(data_path: str):
             total_questions += 1
             
             bl_ans = baseline.reply(user_id, q)
+            time.sleep(1)
             adv_ans = adv.reply(user_id, q)
+            time.sleep(1)
             
             if check_recall(bl_ans, expected): bl_recall_pass += 1
             if check_recall(adv_ans, expected): adv_recall_pass += 1

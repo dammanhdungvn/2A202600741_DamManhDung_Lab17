@@ -1,21 +1,21 @@
-- **Current Location**: At a familiar café near the Hương River — consistent with prior context and now explicitly confirmed as their current location; serves as primary workspace for work and teaching (e.g., preparing for a lab presentation and writing reflection content for students).  
-- **Pet**: Owns and cares for *Con Bơ*, a pet (likely a cat), observed sleeping beside their desk today.  
-- **New Role**: Currently working as an MLOps engineer — explicitly clarified that they are no longer a backend engineer.  
-- **New Activity**: Recently conducted their first benchmark test and noted that the baseline model forgot them very quickly.  
-- **New Insight**: Confirmed that the model’s forgetting behavior aligns with its design: it only has *within-session memory*, i.e., no long-term or cross-session retention.  
-- **New Preference**: Expresses a desire for responses to be more natural, even if full agents perform better — indicating a prioritization of conversational authenticity over optimal performance.  
-- **New Idea/Proposal**: Suggests adding *entity extraction* as a bonus feature.  
-- **User Feedback**: Explicitly requests that `User.md` not be overly long or disorganized — a new constraint on output formatting and structure.  
-- **New Fact**: The user prefers Markdown because it is easy to open and easy to explain to students.  
-- **New Preference**: Still prefers Python, AI applications, and presentation style with real-world examples.  
-- **New Intent**: After this conversation, the user plans to ask a *comprehensive recall question* — indicating a shift toward evaluating long-term understanding or synthesis of previously discussed topics.  
-- **Tóm tắt ngắn về mình**: Tên: dungct; Nghề nghiệp hiện tại: MLOps engineer; Hai mối quan tâm kỹ thuật chính: (1) Quản lý và giám sát mô hình trong sản xuất (MLOps), đặc biệt là vấn đề quên dữ liệu (*forgetting*) và giới hạn bộ nhớ trong phiên làm việc; (2) Triển khai các tính năng bổ sung như trích xuất thực thể (*entity extraction*) để tăng khả năng ứng dụng thực tế cho hệ thống học máy.  
-- **New Fact**: This is the final round of the *sample benchmark* — indicates closure of the current experimental phase, possibly signaling readiness to move to next steps (e.g., analysis, iteration, or deployment).  
-- **New Request**: Wants to test whether the agent can retain information stably across multiple sessions — directly following up on the known *within-session memory* limitation, implying interest in evaluating or mitigating cross-session forgetting behavior.  
-- **New Information**:  
-  - **Name**: dungct  
-  - **Current Occupation**: MLOps engineer  
-  - **Current Location**: Café near Hương River  
-  - **Preferred Drink**: (Not explicitly stated in prior facts; no new info added here — remains unknown)  
-  - **Response Style Preference**: Natural, conversational tone over optimal performance; avoids overly long or disorganized `User.md`  
-- **No Conflicting Facts**: All existing facts remain intact and consistent.
+- **Name:** dungct
+- **Interests:** Python (async, code benchmark cho agent), AI ứng dụng (đặc biệt là xây dựng agent có khả năng ghi nhớ người dùng), memory architecture cho agent (memory compaction, tối ưu hóa kích thước file lưu trữ), RAG, evaluation, benchmark memory cho AI agent, cà phê sữa đá, chụp ảnh, benchmark dữ liệu tiếng Việt, tối ưu hóa dataset hội thoại, nhạc lo-fi, learning journal (markdown - ưu tiên vì tính dễ truy xuất và hỗ trợ giảng dạy), ví dụ thực tế từ startup/side project, kỹ thuật kiểm tra recall chéo phiên (cross-session recall testing), cơ chế xử lý đính chính thông tin (correction handling) trong memory, confidence threshold cho scoring/bonus logic, entity extraction, ưu tiên benchmark dựa trên số liệu định lượng (quantitative metrics), kỹ năng sư phạm/phản tư (bao gồm khái niệm memory decay), trade-off giữa recall và token cost, bài toán tăng trưởng không kiểm soát (growth scalability) của file memory (coi sự tăng trưởng này là chi phí thực tế cần minh bạch hóa), giới hạn của within-session memory, tối ưu hóa tính tự nhiên (conversational flow) của agent, kỹ thuật chống "nhiễu" và cấu trúc hóa file lưu trữ, tính ổn định thông tin dài hạn (long-term information consistency), phương pháp giảng dạy lab thực hành, kiểm tra recall tổng hợp (synthetic recall testing).
+- **Habits:** Chạy bộ lúc 6 giờ sáng; 1 ly cà phê sữa đá/ngày; bắt đầu ngày mới bằng việc check issue; làm việc tại các quán cà phê gần sông Hương; họp online (thường xuyên bị Bơ làm phiền); review/sửa đổi data benchmark tiếng Việt; đọc tài liệu chuyên môn và nghe nhạc lo-fi vào buổi tối; phát triển module memory; benchmark hiệu năng agent; trình bày chia sẻ kiến thức cho nhóm học tập; ăn trưa với mì Quảng; viết reflection cho sinh viên (đánh giá cao hiệu quả học tập qua các bài lab và yêu cầu sinh viên phản tư về memory decay); Bơ (corgi) thường nằm ngủ cạnh bàn làm việc; thực hiện kiểm tra recall tổng hợp định kỳ.
+- **Work Status:** MLOps Engineer, làm việc từ xa tại Huế.
+- **Communication Style:** Ngắn gọn, rõ ý, thực chiến. Ưu tiên: bullet points, ví dụ số liệu, so sánh trade-off, cấu trúc súc tích, độ chính xác cao. Yêu cầu: ví dụ minh họa gắn liền thực tế MLOps. Hệ thống ghi nhớ correction và thread mở từ hội thoại trước. Nguyên tắc cập nhật: luôn ưu tiên thông tin đính chính mới nhất khi xảy ra mâu thuẫn dữ liệu. Quan điểm: xem sự tăng trưởng của file memory là chi phí vận hành thực tế (cost-driven approach).
+- **Goal:** Xây dựng agent ghi nhớ tốt hơn; tối ưu cấu trúc User.md; benchmark hai agent trên cùng tập dữ liệu; hoàn thiện bộ dữ liệu benchmark (đạt mục tiêu 10 phiên); cải thiện tính tự nhiên và độ dài hội thoại (min 10 lượt/cuộc); tối ưu kiểm tra recall chéo phiên; giảm thiểu sai sót khi cập nhật đính chính; triển khai confidence threshold và entity extraction; cân bằng recall và token cost; duy trì cross-session memory bền vững; kiểm chứng tính ổn định của thông tin qua nhiều phiên hội thoại; tích hợp phản tư về memory decay vào quá trình giảng dạy; làm rõ chi phí (cost) của việc tăng trưởng memory cho người dùng/đối tác; thực hiện các bài kiểm tra recall tổng hợp (synthetic recall testing).
+- **Preferences:** Đồ uống: cà phê sữa đá; món ăn: mì Quảng; địa điểm: Huế; phương pháp ghi chép: markdown; phong cách phản hồi: tối giản, cấu trúc hóa, dùng ví dụ thực chiến (MLOps) và số liệu định lượng.
+- **Pets:** Một bé corgi tên Bơ (thường xuyên sử dụng làm đối tượng mẫu/ví dụ trong các hội thoại).
+- **Location:** Huế (Cố định).
+- **Notes:** Không phải streamer nổi tiếng cùng tên. Tập trung tối ưu hệ thống lưu trữ (User.md) tránh lộn xộn/quá tải. Đang trong giai đoạn benchmark và tinh chỉnh tính tự nhiên. Ưu tiên giải quyết vấn đề tăng trưởng file memory và xử lý đính chính thông tin. Thường xuyên kiểm tra khả năng truy xuất thông tin (recall) tổng hợp của agent và độ ổn định dữ liệu qua các phiên. Đã hoàn thành mục tiêu thiết lập tập dữ liệu benchmark với quy mô 10 phiên hội thoại.
+- **Stability Profile (Key Facts):**
+    - Name: dungct
+    - Occupation: MLOps Engineer
+    - Location: Huế (Fixed)
+    - Favorite Drink: Cà phê sữa đá
+    - Favorite Dish: Mì Quảng
+    - Pet: Corgi (tên Bơ)
+    - Communication Style: Ngắn gọn, súc tích, cấu trúc hóa (bullet points), ưu tiên số liệu, thực chiến và cập nhật thông tin theo cơ chế ưu tiên bản đính chính mới nhất.
+    - Perspective: Đánh giá cao giá trị thực tiễn của các bài lab và tư duy phản tư (bao gồm memory decay) trong giảng dạy sinh viên; coi tăng trưởng file memory là chi phí thực tế.
+    - Contextual Usage: Bơ (corgi) là chủ thể thường xuyên được sử dụng làm ví dụ điển hình trong các hội thoại/benchmark.
+    - Current focus: Hoàn tất benchmark cho tập dữ liệu 10 phiên và kiểm tra recall tổng hợp (synthetic recall testing).

@@ -63,9 +63,9 @@ Khi hoàn thiện bài, benchmark nên cho các cột sau:
 
 ## Cách dùng repo này
 
-## Setup môi trường
+### 1. Setup môi trường
 
-Các bạn cần chuẩn bị môi trường Python `>= 3.11` và cài các package cần thiết cho LangChain, LangGraph, provider SDK, `python-dotenv`, `tabulate`, và `pytest`.
+Các bạn cần chuẩn bị môi trường Python `>= 3.11` và cài các package cần thiết.
 
 ```bash
 python3 -m venv .venv
@@ -73,16 +73,47 @@ source .venv/bin/activate
 pip install langchain langgraph langchain-openai langchain-google-genai langchain-anthropic langchain-ollama langchain-openrouter python-dotenv tabulate pytest
 ```
 
-Sau đó làm việc trực tiếp với `src/` và `data/` ở root repo.
+### 2. Cấu hình Provider (Multi-Provider)
 
-Nếu các bạn là sinh viên:
+Hệ thống hỗ trợ chuyển đổi nhà cung cấp (Provider) cực kỳ linh hoạt chỉ bằng một biến duy nhất. Bạn hãy tạo (hoặc sửa) file `.env` tại thư mục gốc với nội dung:
 
-- làm bài trong `src/`
-- dùng `data/` làm benchmark input
+```env
+USE_PROVIDER=gemini  # Hoặc "qwen"
 
-Nếu các bạn là giảng viên hoặc reviewer:
+# Cấu hình cho Gemini (Hỗ trợ Proxy tương thích OpenAI)
+GEMINI_API_KEY=your_gemini_or_proxy_key
+GEMINI_BASE_URL=https://ai-gateway.antco.ai/v1
+GEMINI_MODEL_NAME=gemini-3.1-flash-lite
 
-- dùng `src/` để đánh giá scaffold giao cho sinh viên và kết quả hoàn thiện cuối cùng
+# Cấu hình cho Qwen
+QWEN_API_KEY=your_qwen_api_key
+QWEN_BASE_URL=https://dashscope-intl.aliyuncs.com/compatible-mode/v1
+QWEN_MODEL_NAME1=qwen-plus
+```
+
+### 3. Chạy Unit Test (Bắt buộc kiểm tra trước khi chạy)
+
+Theo đúng quy chuẩn, bạn phải chạy Unit Test và đảm bảo tất cả đều PASS trước khi khởi chạy hệ thống thật:
+
+```bash
+# Chạy Unit Test kiểm tra tính hợp lệ của Provider
+pytest tests/test_provider.py -v
+
+# Chạy Unit Test kiểm tra logic của các Agent (Baseline & Advanced)
+pytest tests/test_agents.py -v
+```
+
+### 4. Chạy Benchmark (Chạy chính)
+
+Sau khi các Test đã `PASS`, bạn chạy ứng dụng qua script benchmark. Hệ thống sẽ quét dữ liệu mẫu và so sánh khả năng nhớ của 2 Agent:
+
+```bash
+PYTHONPATH=. python src/benchmark/benchmark.py --data data/conversations.json
+```
+
+```bash
+PYTHONPATH=. python src/benchmark/benchmark.py --data data/advanced_long_context.json
+```
 
 ## Tài liệu nên đọc tiếp
 
