@@ -166,3 +166,5 @@ Command ends after Phase 2 planning. Report branch, IMPL_PLAN path, and generate
 - [ ] Plan workflow executed and design artifacts generated
 - [ ] Extension hooks dispatched or skipped according to the rules in Mandatory Post-Execution Hooks above
 - [ ] Completion reported to user with branch, plan path, and generated artifacts
+
+All output and documentation MUST be written in Vietnamese.

@@ -29,3 +29,5 @@ If `context_file` is empty or the file cannot be located, the command reports no
 - **PowerShell**: `.specify/extensions/agent-context/scripts/powershell/update-agent-context.ps1 [plan_path]`
 
 When `plan_path` is omitted, the script auto-detects the most recently modified `specs/*/plan.md`.
+
+All output and documentation MUST be written in Vietnamese.
