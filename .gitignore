@@ -1,8 +1,4 @@
-.env
-lab.txt
-labs/
-.pytest_cache/
 __pycache__/
 *.pyc
-.DS_Store
-state/
+.venv/
+.env

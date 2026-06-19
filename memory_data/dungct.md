@@ -1,0 +1,21 @@
+- **Current Location**: At a familiar café near the Hương River — consistent with prior context and now explicitly confirmed as their current location; serves as primary workspace for work and teaching (e.g., preparing for a lab presentation and writing reflection content for students).  
+- **Pet**: Owns and cares for *Con Bơ*, a pet (likely a cat), observed sleeping beside their desk today.  
+- **New Role**: Currently working as an MLOps engineer — explicitly clarified that they are no longer a backend engineer.  
+- **New Activity**: Recently conducted their first benchmark test and noted that the baseline model forgot them very quickly.  
+- **New Insight**: Confirmed that the model’s forgetting behavior aligns with its design: it only has *within-session memory*, i.e., no long-term or cross-session retention.  
+- **New Preference**: Expresses a desire for responses to be more natural, even if full agents perform better — indicating a prioritization of conversational authenticity over optimal performance.  
+- **New Idea/Proposal**: Suggests adding *entity extraction* as a bonus feature.  
+- **User Feedback**: Explicitly requests that `User.md` not be overly long or disorganized — a new constraint on output formatting and structure.  
+- **New Fact**: The user prefers Markdown because it is easy to open and easy to explain to students.  
+- **New Preference**: Still prefers Python, AI applications, and presentation style with real-world examples.  
+- **New Intent**: After this conversation, the user plans to ask a *comprehensive recall question* — indicating a shift toward evaluating long-term understanding or synthesis of previously discussed topics.  
+- **Tóm tắt ngắn về mình**: Tên: dungct; Nghề nghiệp hiện tại: MLOps engineer; Hai mối quan tâm kỹ thuật chính: (1) Quản lý và giám sát mô hình trong sản xuất (MLOps), đặc biệt là vấn đề quên dữ liệu (*forgetting*) và giới hạn bộ nhớ trong phiên làm việc; (2) Triển khai các tính năng bổ sung như trích xuất thực thể (*entity extraction*) để tăng khả năng ứng dụng thực tế cho hệ thống học máy.  
+- **New Fact**: This is the final round of the *sample benchmark* — indicates closure of the current experimental phase, possibly signaling readiness to move to next steps (e.g., analysis, iteration, or deployment).  
+- **New Request**: Wants to test whether the agent can retain information stably across multiple sessions — directly following up on the known *within-session memory* limitation, implying interest in evaluating or mitigating cross-session forgetting behavior.  
+- **New Information**:  
+  - **Name**: dungct  
+  - **Current Occupation**: MLOps engineer  
+  - **Current Location**: Café near Hương River  
+  - **Preferred Drink**: (Not explicitly stated in prior facts; no new info added here — remains unknown)  
+  - **Response Style Preference**: Natural, conversational tone over optimal performance; avoids overly long or disorganized `User.md`  
+- **No Conflicting Facts**: All existing facts remain intact and consistent.

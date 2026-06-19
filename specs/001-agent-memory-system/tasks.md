@@ -29,9 +29,9 @@ description: "Task list for AI Agent Memory System implementation"
 
 **Purpose**: Project initialization and basic structure
 
-- [ ] T001 Initialize `uv venv` and install dependencies
-- [ ] T002 [P] Create base file structure (`src/config/`, `src/memory/`, `src/agents/`)
-- [ ] T003 [P] Load configuration from `.env` in `src/config/config.py`
+- [x] T001 Initialize `uv venv` and install dependencies
+- [x] T002 [P] Create base file structure (`src/config/`, `src/memory/`, `src/agents/`)
+- [x] T003 [P] Load configuration from `.env` in `src/config/config.py`
 
 ---
 
@@ -41,8 +41,8 @@ description: "Task list for AI Agent Memory System implementation"
 
 **⚠️ CRITICAL**: No user story work can begin until this phase is complete
 
-- [ ] T004 Define `BaseAgent` and data structures in `src/memory/__init__.py`
-- [ ] T005 [P] Setup initial TDD framework in `src/test_agents.py`
+- [x] T004 Define `BaseAgent` and data structures in `src/memory/__init__.py`
+- [x] T005 [P] Setup initial TDD framework in `src/test_agents.py`
 
 **Checkpoint**: Foundation ready - user story implementation can now begin in parallel
 
@@ -58,14 +58,14 @@ description: "Task list for AI Agent Memory System implementation"
 
 > **NOTE: Write these tests FIRST, ensure they FAIL before implementation**
 
-- [ ] T006 [P] [US1] Write test for `User.md` read/write/edit operations in `src/test_agents.py`
-- [ ] T007 [P] [US1] Write test for Cross-Session recall (Baseline fails, Advanced passes) in `src/test_agents.py`
+- [x] T006 [P] [US1] Write test for `User.md` read/write/edit operations in `src/test_agents.py`
+- [x] T007 [P] [US1] Write test for Cross-Session recall (Baseline fails, Advanced passes) in `src/test_agents.py`
 
 ### Implementation for User Story 1
 
-- [ ] T008 [P] [US1] Implement `UserProfileStore` in `src/memory/profile_store.py`
-- [ ] T009 [P] [US1] Implement `BaselineAgent` in `src/agents/baseline/agent_baseline.py`
-- [ ] T010 [US1] Implement `AdvancedAgent` profile logic in `src/agents/advanced/agent_advanced.py` (depends on T008)
+- [x] T008 [P] [US1] Implement `UserProfileStore` in `src/memory/profile_store.py`
+- [x] T009 [P] [US1] Implement `BaselineAgent` in `src/agents/baseline/agent_baseline.py`
+- [x] T010 [US1] Implement `AdvancedAgent` profile logic in `src/agents/advanced/agent_advanced.py` (depends on T008)
 
 **Checkpoint**: At this point, User Story 1 should be fully functional and testable independently. MVP is achieved.
 
@@ -79,13 +79,13 @@ description: "Task list for AI Agent Memory System implementation"
 
 ### Tests for User Story 2 (MANDATORY TDD) ⚠️
 
-- [ ] T011 [P] [US2] Write test verifying compaction trigger thresholds in `src/test_agents.py`
-- [ ] T012 [P] [US2] Write test asserting prompt load reduction vs Baseline in `src/test_agents.py`
+- [x] T011 [P] [US2] Write test verifying compaction trigger thresholds in `src/test_agents.py`
+- [x] T012 [P] [US2] Write test asserting prompt load reduction vs Baseline in `src/test_agents.py`
 
 ### Implementation for User Story 2
 
-- [ ] T013 [P] [US2] Implement `CompactMemoryManager` in `src/memory/memory_store.py`
-- [ ] T014 [US2] Update `AdvancedAgent` to integrate compaction logic in `src/agents/advanced/agent_advanced.py`
+- [x] T013 [P] [US2] Implement `CompactMemoryManager` in `src/memory/memory_store.py`
+- [x] T014 [US2] Update `AdvancedAgent` to integrate compaction logic in `src/agents/advanced/agent_advanced.py`
 
 **Checkpoint**: At this point, User Stories 1 AND 2 should both work independently.
 
@@ -99,12 +99,12 @@ description: "Task list for AI Agent Memory System implementation"
 
 ### Tests for User Story 3 (MANDATORY TDD) ⚠️
 
-- [ ] T015 [P] [US3] Write mock integration test for LLM Dashscope adapter in `src/test_agents.py`
+- [x] T015 [P] [US3] Write mock integration test for LLM Dashscope adapter in `src/test_agents.py`
 
 ### Implementation for User Story 3
 
-- [ ] T016 [P] [US3] Implement dynamic client instantiation in `src/config/config.py`
-- [ ] T017 [US3] Connect LangChain/LangGraph pipelines to Qwen models in agents.
+- [x] T016 [P] [US3] Implement dynamic client instantiation in `src/config/config.py`
+- [x] T017 [US3] Connect LangChain/LangGraph pipelines to Qwen models in agents.
 
 **Checkpoint**: All user stories should now be independently functional.
 
@@ -114,9 +114,9 @@ description: "Task list for AI Agent Memory System implementation"
 
 **Purpose**: Improvements that affect multiple user stories
 
-- [ ] T018 Implement Standard & Stress Benchmark suite in `src/benchmark/benchmark.py`
-- [ ] T019 Run full benchmark and ensure all 6 metrics (Tokens, Recall, Compactions, etc.) correctly display.
-- [ ] T020 Run quickstart.md validation to ensure everything works flawlessly.
+- [x] T018 Implement Standard & Stress Benchmark suite in `src/benchmark/benchmark.py`
+- [x] T019 Run full benchmark and ensure all 6 metrics (Tokens, Recall, Compactions, etc.) correctly display.
+- [x] T020 Run quickstart.md validation to ensure everything works flawlessly.
 
 ---
 
